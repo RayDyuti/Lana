@@ -1,0 +1,82 @@
+
+.flashcardPage-container {
+  position: relative; /* Make the parent container relative for positioning */
+  height: 100vh; /* Full viewport height */
+  background-image: url('/flashpage-background/flashcard-page2.png'); /* Path to your image */
+  background-size: cover; /* Ensure the image covers the entire container */
+  background-position: center; /* Centers the image */
+  color: white; /* Text color */
+  text-align: center; /* Center text */
+  overflow: hidden; /* Prevents the background image from overflowing */
+}
+
+.flashcardPage-container::before {
+  content: ""; /* Necessary for pseudo-elements */
+  position: absolute; /* Position it absolutely within the parent */
+  top: 0; /* Align to the top */
+  left: 0; /* Align to the left */
+  right: 0; /* Align to the right */
+  bottom: 0; /* Align to the bottom */
+  background-image: inherit; /* Inherit the background image */
+  background-size: inherit; /* Ensure the background size matches the parent */
+  background-position: inherit; /* Ensure the background position matches the parent */
+  filter: blur(550px); /* Apply the blur effect */
+  z-index: -1; /* Place the pseudo-element behind the content */
+}
+
+
+
+
+
+.button-container {
+  margin-top: 200px;
+  display:flex;
+  justify-content:space-around;
+}
+
+.camera-button {
+  background-color: darkblue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 50px;
+  font-size: 24px;
+  cursor: pointer;
+  margin-right: 10px;
+  margin-top: 5px
+}
+
+.personalize-button {
+  background-color: #4CAF50; /* Green background */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 15px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 5px
+}
+.about-camera{
+  width: 25%;
+  border: 2px solid black;
+  border-radius: 5px;
+  background-color: black;
+  color:white;
+}
+.about-personalize{
+  width: 25%;
+  border: 2px solid black;
+  border-radius: 5px;
+  background-color: black;
+  color:white;
+}
+
+.text-camera{
+  margin-top: 5px;
+  
+
+}
+
+.text-personalize{
+  margin-top: 5px;
+}
